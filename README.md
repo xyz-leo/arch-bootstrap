@@ -70,14 +70,15 @@ Live ISO (root)
 
 ## Usage
 
-1. Get the files into the live environment. Most simple way is to git clone this repo and enter this folder:
+1. Get the files into the live environment. Most simple way is to git clone this repo:
    ```bash
-   git clone https://github.com/xyz-leo/dotfiles
-   cd dotfiles/arch-bootstrap
+   pacman -Sy git        # only if the ISO doesn't have git
+   git clone https://github.com/xyz-leo/arch-bootstrap
+   cd arch-bootstrap
    ```
    Or run a quick HTTP server on your host, then `curl` the files from the VM.
 
-   If you will be running on the host, in this directory:
+   If you will be running on the host, in the repo folder:
    ```bash
    python3 -m http.server 8000
    ```

@@ -233,7 +233,8 @@ write_summary() {
     cat <<EOF
 # System summary
 
-Installed on $(date +%F) by arch-bootstrap. To verify everything
+Installed on $(date +%F) by arch-bootstrap
+(https://github.com/xyz-leo/arch-bootstrap). To verify everything
 below is in place, run:
 
 \`\`\`bash
@@ -318,13 +319,14 @@ command from inside it, then reboot into the normal entry. Afterwards
 \`sudo snaptool clean\`.
 
 **About snaptool:** it is not an Arch package. It is a small bash script from
-arch-bootstrap (\`arch-bootstrap/snaptool\`), installed to
+arch-bootstrap (\`snaptool\` in https://github.com/xyz-leo/arch-bootstrap), installed to
 \`/usr/local/bin/snaptool\`, that only runs standard \`btrfs\`/\`snapper\`/\`mount\`
 commands. The README ("What snaptool does underneath") has the same steps by
 hand, e.g. for the Arch live ISO when this system won't boot at all.
 
 Snapshots are on the same disk: they protect against mistakes, not against
-the disk dying. Full explanation: README of arch-bootstrap, "btrfs".
+the disk dying. Full explanation: "btrfs" section of
+https://github.com/xyz-leo/arch-bootstrap#btrfs
 EOF
     fi
 
